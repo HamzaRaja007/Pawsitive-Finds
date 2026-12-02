@@ -25,7 +25,7 @@ export function MissionSection() {
         <div className="lg:col-span-6">
           <div className="relative rounded-3xl overflow-hidden shadow-xl border border-[#E6DBC6] aspect-[4/3]">
             <img
-              src="/images/mission-eco.jpg"
+              src="./images/mission-eco.jpg"
               alt="Natural dog treats, hemp rope toys, and compostable kraft packaging on linen"
               className="w-full h-full object-cover"
             />

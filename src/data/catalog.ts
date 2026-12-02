@@ -33,28 +33,28 @@ export const CATEGORIES: CategoryInfo[] = [
     title: 'Natural Treats & Chews',
     subtitle: '100% natural, grain-free buffalo horns, yak chews & air-dried bites.',
     itemCount: '45+ Finds',
-    image: '/images/cat-treats.jpg',
+    image: './images/cat-treats.jpg',
   },
   {
     id: 'toys',
     title: 'Eco & Enrichment Toys',
     subtitle: 'Sustainable jute, hemp & recycled plush built for happy play.',
     itemCount: '38+ Finds',
-    image: '/images/cat-toys.jpg',
+    image: './images/cat-toys.jpg',
   },
   {
     id: 'personalised',
     title: 'Personalised Dogs & Hoomans',
     subtitle: 'Custom embroidered bandanas, coats & matching hooman hoodies.',
     itemCount: '60+ Finds',
-    image: '/images/cat-personalised.jpg',
+    image: './images/cat-personalised.jpg',
   },
   {
     id: 'accessories',
     title: 'Coats, Gifts & Accessories',
     subtitle: 'Heavy-duty waterproof coats, walking gear & Alex Clark giftware.',
     itemCount: '120+ Finds',
-    image: '/images/cat-accessories.jpg',
+    image: './images/cat-accessories.jpg',
   },
 ];
 
@@ -66,7 +66,7 @@ export const PRODUCTS: Product[] = [
     categoryLabel: 'Coats & Walking',
     price: 14.99,
     badge: 'Bestseller',
-    image: '/images/cat-accessories.jpg',
+    image: './images/cat-accessories.jpg',
     shortDesc: 'Weatherproof outer shell with warm fleece lining in 2 classic colours.',
     fullDesc:
       'Designed for brisk British coastal walks, this heavy-duty dog coat is windproof, rainproof, and lined for warmth without restricting movement. Available in Olive & Charcoal across multiple sizes.',
@@ -84,7 +84,7 @@ export const PRODUCTS: Product[] = [
     categoryLabel: 'Eco Toys',
     price: 8.85,
     badge: 'Seasonal Eco',
-    image: '/images/cat-toys.jpg',
+    image: './images/cat-toys.jpg',
     shortDesc: 'Festive, durable eco-friendly plush & natural fibre dog toy.',
     fullDesc:
       'Crafted from sustainable natural fibres and recycled fill for festive fetch and cuddle sessions without single-use plastics.',
@@ -100,7 +100,7 @@ export const PRODUCTS: Product[] = [
     categoryLabel: 'Eco Toys',
     price: 8.5,
     badge: 'Eco Pick',
-    image: '/images/cat-toys.jpg',
+    image: './images/cat-toys.jpg',
     shortDesc: 'Cheeky Christmas pudding eco toy made for gentle & medium chewers.',
     fullDesc:
       'A charming, earth-conscious holiday toy that brings seasonal cheer to your pup’s toy basket using sustainably sourced fabrics.',
@@ -116,7 +116,7 @@ export const PRODUCTS: Product[] = [
     categoryLabel: 'Natural Treats',
     price: 6.5,
     badge: '100% Natural',
-    image: '/images/cat-treats.jpg',
+    image: './images/cat-treats.jpg',
     shortDesc: 'Long-lasting, single-ingredient dental chew rich in natural keratin.',
     fullDesc:
       'Ethically sourced, chemical-free buffalo horn that satisfies natural chewing instincts while helping keep teeth clean and gums healthy.',
@@ -132,7 +132,7 @@ export const PRODUCTS: Product[] = [
     categoryLabel: 'Personalised',
     price: 12.0,
     badge: 'Custom Made',
-    image: '/images/cat-personalised.jpg',
+    image: './images/cat-personalised.jpg',
     shortDesc: 'Soft organic cotton bandana custom-embroidered with your dog’s name.',
     fullDesc:
       'Handmade to order in Faversham. Slip-on collar style so it stays neatly in place on muddy woodland walks. Custom orders ship within 3–7 days.',
@@ -151,7 +151,7 @@ export const PRODUCTS: Product[] = [
     price: 28.0,
     compareAtPrice: 34.0,
     badge: 'Save £6',
-    image: '/images/cat-personalised.jpg',
+    image: './images/cat-personalised.jpg',
     shortDesc: 'Cosy matching organic-blend sweatshirt for dog walks & coffee runs.',
     fullDesc:
       'Celebrate the bond between hooman and hound. Add custom chest or collar embroidery with your pup’s name (up to 12 characters).',
@@ -168,7 +168,7 @@ export const PRODUCTS: Product[] = [
     category: 'accessories',
     categoryLabel: 'Gifts & Home',
     price: 9.5,
-    image: '/images/cat-accessories.jpg',
+    image: './images/cat-accessories.jpg',
     shortDesc: 'Illustrated reusable tote featuring charming British countryside dogs.',
     fullDesc:
       'Ditch single-use carrier bags with this sturdy, wipe-clean reusable shopping bag illustrated by beloved British artist Alex Clark.',
@@ -183,7 +183,7 @@ export const PRODUCTS: Product[] = [
     category: 'accessories',
     categoryLabel: 'Gifts & Home',
     price: 10.2,
-    image: '/images/cat-accessories.jpg',
+    image: './images/cat-accessories.jpg',
     shortDesc: 'Fine bone china mug adorned with festive illustrated pups.',
     fullDesc:
       'A thoughtful gift for dog lovers—ideal for post-walk tea and hot chocolate. Dishwasher safe and packed in plastic-free protective paper.',
@@ -199,7 +199,7 @@ export const PRODUCTS: Product[] = [
     categoryLabel: 'Natural Treats',
     price: 7.25,
     badge: 'High Protein',
-    image: '/images/cat-treats.jpg',
+    image: './images/cat-treats.jpg',
     shortDesc: 'Hard-wearing, low-odour vegetarian cheese chew for dogs.',
     fullDesc:
       'Made from 100% natural yak and cow milk with a touch of lime juice. Grain-free, gluten-free, and keeps dogs happily occupied for hours.',
@@ -214,7 +214,7 @@ export const PRODUCTS: Product[] = [
     category: 'accessories',
     categoryLabel: 'Gifts & Home',
     price: 7.0,
-    image: '/images/cat-accessories.jpg',
+    image: './images/cat-accessories.jpg',
     shortDesc: '100% cotton kitchen tea towel with joyful illustrated dogs.',
     fullDesc:
       'Soft, absorbent, and full of character—a lovely stocking filler or housewarming gift for fellow dog owners.',
@@ -229,7 +229,7 @@ export const PRODUCTS: Product[] = [
     category: 'toys',
     categoryLabel: 'Eco Toys',
     price: 9.25,
-    image: '/images/cat-toys.jpg',
+    image: './images/cat-toys.jpg',
     shortDesc: 'Tough, tooth-flossing natural hemp rope ring for interactive play.',
     fullDesc:
       'Woven from sustainably grown hemp and unbleached cotton. Naturally antibacterial and gentle on gums during tug-of-war.',
@@ -244,7 +244,7 @@ export const PRODUCTS: Product[] = [
     category: 'accessories',
     categoryLabel: 'Gifts & Home',
     price: 2.8,
-    image: '/images/cat-accessories.jpg',
+    image: './images/cat-accessories.jpg',
     shortDesc: 'Pocket-sized reusable tin—great for training treats or lip balm.',
     fullDesc:
       'A charming pocket tin illustrated with festive dogs, handy for keeping a few natural training rewards in your coat pocket on walks.',

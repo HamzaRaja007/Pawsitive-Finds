@@ -31,11 +31,11 @@ interface AdminDashboardProps {
 }
 
 const PRESET_IMAGES = [
-  { label: 'Natural Treats', url: '/images/cat-treats.jpg' },
-  { label: 'Eco Toys', url: '/images/cat-toys.jpg' },
-  { label: 'Personalised', url: '/images/cat-personalised.jpg' },
-  { label: 'Coats & Gifts', url: '/images/cat-accessories.jpg' },
-  { label: 'Eco Mission', url: '/images/mission-eco.jpg' },
+  { label: 'Natural Treats', url: './images/cat-treats.jpg' },
+  { label: 'Eco Toys', url: './images/cat-toys.jpg' },
+  { label: 'Personalised', url: './images/cat-personalised.jpg' },
+  { label: 'Coats & Gifts', url: './images/cat-accessories.jpg' },
+  { label: 'Eco Mission', url: './images/mission-eco.jpg' },
 ];
 
 const CATEGORY_LABELS: Record<Exclude<CategoryId, 'all'>, string> = {
@@ -53,7 +53,7 @@ function createEmptyProduct(): Product {
     categoryLabel: 'Natural Treats',
     price: 9.99,
     badge: '',
-    image: '/images/cat-treats.jpg',
+    image: './images/cat-treats.jpg',
     shortDesc: '',
     fullDesc: '',
     variants: ['Standard'],

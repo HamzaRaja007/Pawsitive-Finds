@@ -11,7 +11,7 @@ export function Hero({ onBrowseAll, onBrowsePersonalised }: HeroProps) {
       {/* Background Image */}
       <div className="absolute inset-0">
         <img
-          src="/images/hero-dog.jpg"
+          src="./images/hero-dog.jpg"
           alt="Golden retriever in an olive waterproof coat walking with owner on the British coast"
           className="w-full h-full object-cover object-center sm:object-right"
         />
